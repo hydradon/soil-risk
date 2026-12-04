@@ -12,3 +12,4 @@
 - [0010 Combining soil and weather](0010-combining-soil-and-weather.md)
 - [0011 Reading the soil map without extra tools](0011-reading-soil-map.md)
 - [0012 Setting the weather ranges from Alberta data](0012-weather-ranges.md)
+- [0013 What raises the score, and how to read it](0013-score-direction-and-reading.md)

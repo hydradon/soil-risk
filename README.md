@@ -93,6 +93,7 @@ data/           created by the ingest (raw files and soilrisk.db)
 ## Documentation
 
 - [docs/how-to.md](docs/how-to.md): how to use the API, with real examples.
+- [docs/scoring.md](docs/scoring.md): how the score is calculated, with a worked example.
 - [docs/adr/](docs/adr/README.md): decision records, one page per decision.
 - [docs/extending.md](docs/extending.md): how to add all of Canada or a trained model, and the known limits.
 - [docs/production-design.md](docs/production-design.md): a plan for running soilrisk in production, with a diagram.
